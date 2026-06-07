@@ -211,16 +211,7 @@ const PORTFOLIO_CONFIG = {
     }
   ],
 
-  references: [
-    {
-      name: "Mr. Nishantha Weerakoon",
-      title: "Lecturer",
-      department: "Faculty of Applied Sciences",
-      institution: "Rajarata University of Sri Lanka",
-      email: "nsw@rjt.ac.lk",
-      phone: "+94 25 226 6384 | +94 71 682 8030"
-    }
-  ]
+  references: []
 };
 
 // Export config for ES Modules if needed, or bind to window
