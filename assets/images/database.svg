@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradients -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09070f" />
+      <stop offset="100%" stop-color="#120e1c" />
+    </linearGradient>
+    
+    <!-- Table Header Gradients -->
+    <linearGradient id="header-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    
+    <!-- Connector Glow -->
+    <filter id="glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Dark Background -->
+  <rect width="600" height="400" fill="url(#bg-grad)" />
+
+  <!-- Dotted Blueprint Grid -->
+  <path d="M0,40 H600 M0,80 H600 M0,120 H600 M0,160 H600 M0,200 H600 M0,240 H600 M0,280 H600 M0,320 H600 M0,360 H600" stroke="#ffffff" stroke-opacity="0.02" stroke-width="1" />
+  <path d="M40,0 V400 M80,0 V400 M120,0 V400 M160,0 V400 M200,0 V400 M240,0 V400 M280,0 V400 M320,0 V400 M360,0 V400 M400,0 V400 M440,0 V400 M480,0 V400 M520,0 V400 M560,0 V400" stroke="#ffffff" stroke-opacity="0.02" stroke-width="1" />
+
+  <!-- Relations Connector Line -->
+  <path d="M210,130 H280 V255 H350" fill="none" stroke="#6366f1" stroke-width="2.5" stroke-dasharray="4" filter="url(#glow)" />
+  <circle cx="210" cy="130" r="5" fill="#7c3aed" filter="url(#glow)" />
+  <circle cx="350" cy="255" r="5" fill="#6366f1" filter="url(#glow)" />
+
+  <!-- TABLE 1: Students -->
+  <g transform="translate(40, 50)">
+    <!-- Table Container -->
+    <rect width="170" height="150" rx="8" fill="#131124" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+    
+    <!-- Table Header -->
+    <rect width="170" height="35" rx="8" fill="url(#header-grad)" />
+    <rect y="27" width="170" height="8" fill="url(#header-grad)" /> <!-- Flat bottom -->
+    <text x="15" y="22" font-family="'Outfit', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">tbl_students</text>
+    
+    <!-- Table Rows -->
+    <text x="15" y="62" font-family="'Inter', sans-serif" font-size="10.5" fill="#f5f3ff">🔑 student_id</text>
+    <text x="120" y="62" font-family="'Inter', sans-serif" font-size="9" fill="#9da0b5">INT</text>
+    
+    <text x="15" y="87" font-family="'Inter', sans-serif" font-size="10.5" fill="#f5f3ff">👤 name</text>
+    <text x="120" y="87" font-family="'Inter', sans-serif" font-size="9" fill="#9da0b5">VARCHAR</text>
+    
+    <text x="15" y="112" font-family="'Inter', sans-serif" font-size="10.5" fill="#f5f3ff">🏠 room_no</text>
+    <text x="120" y="112" font-family="'Inter', sans-serif" font-size="9" fill="#9da0b5">INT</text>
+
+    <text x="15" y="137" font-family="'Inter', sans-serif" font-size="10.5" fill="#f5f3ff">📞 contact</text>
+    <text x="120" y="137" font-family="'Inter', sans-serif" font-size="9" fill="#9da0b5">VARCHAR</text>
+  </g>
+
+  <!-- TABLE 2: Rooms -->
+  <g transform="translate(350, 180)">
+    <!-- Table Container -->
+    <rect width="170" height="125" rx="8" fill="#131124" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1" />
+    
+    <!-- Table Header -->
+    <rect width="170" height="35" rx="8" fill="url(#header-grad)" />
+    <rect y="27" width="170" height="8" fill="url(#header-grad)" />
+    <text x="15" y="22" font-family="'Outfit', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">tbl_rooms</text>
+    
+    <!-- Table Rows -->
+    <text x="15" y="62" font-family="'Inter', sans-serif" font-size="10.5" fill="#f5f3ff">🔑 room_no</text>
+    <text x="120" y="62" font-family="'Inter', sans-serif" font-size="9" fill="#9da0b5">INT</text>
+    
+    <text x="15" y="87" font-family="'Inter', sans-serif" font-size="10.5" fill="#f5f3ff">🛏️ capacity</text>
+    <text x="120" y="87" font-family="'Inter', sans-serif" font-size="9" fill="#9da0b5">INT</text>
+    
+    <text x="15" y="112" font-family="'Inter', sans-serif" font-size="10.5" fill="#f5f3ff">💰 monthly_fee</text>
+    <text x="120" y="112" font-family="'Inter', sans-serif" font-size="9" fill="#9da0b5">DECIMAL</text>
+  </g>
+
+  <!-- Floating Database Icon Detail -->
+  <g transform="translate(500, 40)" opacity="0.5">
+    <ellipse cx="30" cy="15" rx="20" ry="8" fill="none" stroke="#a78bfa" stroke-width="1.5" filter="url(#glow)" />
+    <path d="M10,15 V25 A20,8 0 0,0 50,25 V15" fill="none" stroke="#a78bfa" stroke-width="1.5" filter="url(#glow)" />
+    <path d="M10,25 V35 A20,8 0 0,0 50,35 V25" fill="none" stroke="#a78bfa" stroke-width="1.5" filter="url(#glow)" />
+  </g>
+</svg>

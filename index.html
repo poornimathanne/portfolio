@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Poornima Thenna - IT Undergraduate, Data Analyst, Cloud & Web Developer. Highlighting software projects, Microsoft Azure certifications, and academic details.">
+  <meta name="keywords" content="Poornima Thenna, IT Undergraduate, Rajarata University, Data Analyst, Cloud Engineer, Web Developer, Portfolio, Sri Lanka">
+  <meta name="author" content="Poornima Thenna">
+  
+  <!-- OpenGraph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Poornima Thenna | Portfolio">
+  <meta property="og:description" content="Explore the projects, skills, and certifications of Poornima Thenna, an IT undergraduate specializing in Cloud, Data, and Web technologies.">
+  <meta property="og:image" content="">
+  
+  <title>Poornima Thenna | Portfolio</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Ambient Background Blobs -->
+  <div class="ambient-blob blob-1"></div>
+  <div class="ambient-blob blob-2"></div>
+  <div class="ambient-blob blob-3"></div>
+
+  <!-- Floating Glass Bubbles -->
+  <div class="bubble bubble-1"></div>
+  <div class="bubble bubble-2"></div>
+  <div class="bubble bubble-3"></div>
+  <div class="bubble bubble-4"></div>
+  <div class="bubble bubble-5"></div>
+  <div class="bubble bubble-6"></div>
+  <div class="bubble bubble-7"></div>
+  <div class="bubble bubble-8"></div>
+
+  <!-- Custom Cursor Trail -->
+  <div class="custom-cursor-outline"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress"></div>
+
+  <!-- Background Particle Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        Poornima<span class="logo-dot"></span>
+      </a>
+      
+      <ul class="nav-links" id="nav-menu">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#volunteering">Volunteering</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      
+      <div style="display: flex; gap: 12px; align-items: center;">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="fas fa-sun"></i>
+        </button>
+        <button id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Toggle Mobile Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-subtitle">Welcome to my space</div>
+          <h1 id="hero-name" class="hero-title gradient-text">Poornima Thenna</h1>
+          <div class="hero-typing">I'm a <span></span></div>
+          <p id="hero-desc" class="hero-desc"></p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Projects <i class="fas fa-arrow-right"></i></a>
+            <a href="#contact" class="btn btn-secondary">Let's Connect</a>
+          </div>
+          <div class="hero-cover-links" id="hero-cover-contact"></div>
+        </div>
+        <div class="hero-avatar">
+          <div class="avatar-frame">
+            <div class="avatar-glow"></div>
+            <img id="hero-profile-img" src="" alt="Poornima Thenna">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & EDUCATION SECTION -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-info">
+            <p id="about-text"></p>
+            
+            <div class="stats-grid">
+              <div class="stat-card glass-card">
+                <div id="stat-projects" class="stat-number">0+</div>
+                <div class="stat-label">Projects Built</div>
+              </div>
+              <div class="stat-card glass-card">
+                <div id="stat-certs" class="stat-number">0</div>
+                <div class="stat-label">Certifications</div>
+              </div>
+              <div class="stat-card glass-card">
+                <div id="stat-experience" class="stat-number">0</div>
+                <div class="stat-label">Volunteering Roles</div>
+              </div>
+            </div>
+          </div>
+          
+          <div>
+            <h3 style="font-size: 1.5rem; margin-bottom: 24px; color: var(--accent-primary);">Education</h3>
+            <div class="edu-timeline" id="education-timeline">
+              <!-- Rendered Dynamically via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-category glass-card reveal">
+            <h3><i class="fas fa-code"></i> Languages</h3>
+            <div class="skill-list" id="skills-languages">
+              <!-- Rendered Dynamically via JS -->
+            </div>
+          </div>
+          
+          <div class="skill-category glass-card reveal">
+            <h3><i class="fas fa-tools"></i> Tools & Databases</h3>
+            <div class="skill-list" id="skills-tools">
+              <!-- Rendered Dynamically via JS -->
+            </div>
+          </div>
+          
+          <div class="skill-category glass-card reveal">
+            <h3><i class="fas fa-network-wired"></i> Focus Domains</h3>
+            <div class="skill-list" id="skills-domains">
+              <!-- Rendered Dynamically via JS -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
+        
+        <!-- Filter Tabs -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="web">Web Dev</button>
+          <button class="filter-btn" data-filter="ml">ML & Data</button>
+          <button class="filter-btn" data-filter="network">Networking</button>
+          <button class="filter-btn" data-filter="software">Software & DB</button>
+        </div>
+        
+        <div class="projects-grid" id="projects-container">
+          <!-- Rendered Dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section id="certifications">
+      <div class="container">
+        <h2 class="section-title">Certifications</h2>
+        <div class="certs-grid" id="certifications-container">
+          <!-- Rendered Dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- VOLUNTEERING SECTION -->
+    <section id="volunteering">
+      <div class="container">
+        <h2 class="section-title">Volunteering & Leadership</h2>
+        <div class="volunteer-grid" id="volunteering-container">
+          <!-- Rendered Dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-grid">
+          
+          <div class="contact-info reveal">
+            <p style="color: var(--text-secondary); margin-bottom: 10px;">Feel free to reach out to me for collaborations, internship opportunities, or just to chat about technology!</p>
+            
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <div class="contact-label">Email</div>
+                <div class="contact-value"><a id="contact-email-link" href="">poornimathenna@gmail.com</a></div>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <div class="contact-label">Phone</div>
+                <div class="contact-value"><a id="contact-phone-link" href="">076 6625923</a></div>
+              </div>
+            </div>
+            
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <div class="contact-label">Address</div>
+                <div class="contact-value" id="contact-address">No 109, Palleweragama, Kaikwala Matale</div>
+              </div>
+            </div>
+
+            <!-- Reference Section -->
+            <div id="references-container">
+              <!-- Rendered Dynamically via JS -->
+            </div>
+          </div>
+          
+          <!-- Contact Form -->
+          <div class="reveal">
+            <form class="contact-form glass-card" id="contact-form">
+              <div class="form-group">
+                <label for="form-name" class="form-label">Full Name *</label>
+                <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email Address *</label>
+                <input type="email" id="form-email" class="form-input" placeholder="yourname@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="form-subject" class="form-label">Subject</label>
+                <input type="text" id="form-subject" class="form-input" placeholder="Let's collaborate">
+              </div>
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message *</label>
+                <textarea id="form-message" class="form-input" placeholder="Your message here..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="margin-top: 10px;">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-socials">
+        <a id="footer-linkedin" href="" class="social-link" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a id="footer-email" href="" class="social-link" aria-label="Email"><i class="far fa-envelope"></i></a>
+      </div>
+      <div class="footer-text">
+        &copy; 2026 Poornima Thenna. All rights reserved. Designed with passion.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
